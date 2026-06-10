@@ -64,6 +64,7 @@ plot2d3('gnn', r);
 
 ```
 TABULATION
+
 <img width="882" height="1626" alt="image" src="https://github.com/user-attachments/assets/89aa0876-1e6f-4439-b011-edcc33c354e4" />
 <img width="1080" height="1310" alt="image" src="https://github.com/user-attachments/assets/e6211586-1441-439e-9f69-e53e552ec784" />
 
