@@ -37,17 +37,17 @@ PROGRAM:
 
 function X=f(x) 
     z=3*(1-x)**2; 
-    X=3*x*z; 
+    X=2*x*z; 
 endfunction 
 
-a=0; b=1; 
+a=0; b=2; 
 EX=intg(a,b,f); 
 disp(EX,"i) Mean of X =") 
 
 
 function X2=g(x) 
     z=3*(1-x)**2; 
-    X2=3*x**2 *z; 
+    X2=2*x**2 *z; 
 endfunction 
 
 EX2=intg(a,b,g); 
